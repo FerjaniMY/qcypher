@@ -19,4 +19,20 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://qcipher.de/index_de.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://qcipher.de/"/>
   </url>
+  <url>
+    <loc>https://qcipher.de/news.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qcipher.de/news.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qcipher.de/news_de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qcipher.de/news.html"/>
+  </url>
+  <url>
+    <loc>https://qcipher.de/news_de.html</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://qcipher.de/news.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://qcipher.de/news_de.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qcipher.de/news.html"/>
+  </url>
 </urlset>
