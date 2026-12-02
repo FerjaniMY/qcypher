@@ -97,7 +97,8 @@
     <meta name="theme-color" content="#ffffff" />
     <link rel="preload" href="assets/fonts/inter-editorial-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="assets/research.css?v=deployment" />
+    <link rel="stylesheet" href="assets/research.css?v=soft-gray" />
+    <script src="assets/contact.js" defer></script>
   </head>
   <body id="top">
     <a class="skip" href="#main">Zum Inhalt</a>
@@ -154,7 +155,41 @@
 
       <section class="chapter" id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Mit uns arbeiten</h2>
-        <p class="reading-column"><a href="https://www.linkedin.com/company/qcipher">QCipher auf LinkedIn kontaktieren <span aria-hidden="true">↗</span></a></p>
+        <p class="reading-column">Erzählen Sie uns kurz von Ihrem Anliegen.</p>
+        <form class="contact-form" action="https://qcipher-requests-gwc.azurewebsites.net/api/requests?language=de" method="post"
+              data-sending="Anfrage wird gesendet …" data-success="Vielen Dank. Ihre Anfrage ist bei QCipher eingegangen." data-error="Ihre Anfrage konnte nicht bestätigt werden. Ihre Angaben sind noch im Formular. Bitte versuchen Sie es erneut.">
+          <input type="hidden" name="language" value="de" />
+          <div class="form-trap" aria-hidden="true">
+            <label>Website <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+          </div>
+          <div class="field">
+            <label for="request-role">Ich melde mich als</label>
+            <select id="request-role" name="role" required>
+              <option value="" disabled selected>Bitte auswählen</option>
+              <option value="partner">Potenzieller Partner</option>
+              <option value="candidate">Bewerberin oder Bewerber</option>
+              <option value="investor">Investor</option>
+              <option value="customer">Potenzieller Kunde</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="request-name">Name (optional)</label>
+              <input id="request-name" name="name" autocomplete="name" maxlength="120" />
+            </div>
+            <div class="field">
+              <label for="request-email">E-Mail-Adresse</label>
+              <input id="request-email" name="email" type="email" autocomplete="email" required maxlength="254" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="request-message">Nachricht</label>
+            <textarea id="request-message" name="message" rows="5" maxlength="3000" required></textarea>
+          </div>
+          <button type="submit">Anfrage senden</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <p class="reading-column contact-fallback">Fragen zum Formular? <a href="https://www.linkedin.com/company/qcipher">QCipher auf LinkedIn kontaktieren</a>.</p>
       </section>
     </main>
     <footer>

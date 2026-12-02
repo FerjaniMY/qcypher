@@ -32,7 +32,7 @@
   --display: "Inter Tight", Inter, Helvetica, Arial, sans-serif;
   font-family: Inter, Helvetica, Arial, sans-serif;
   color: var(--body);
-  background: #fff;
+  background: #f7f7f7;
   scroll-padding-top: 1.5rem;
 }
 
@@ -65,6 +65,8 @@ a:hover, summary:hover { color: var(--accent); text-decoration-color: currentCol
   transform: translateY(-160%);
 }
 .skip:focus { transform: none; color: white; }
+
+.masthead { display: flow-root; border-bottom: 1px solid var(--line); }
 
 .masthead-inner {
   position: relative;
@@ -172,6 +174,7 @@ article + article, .focus-outlook { margin-top: 1.5rem; }
 }
 .contact-form button:hover { background: #393733; }
 .contact-form button:disabled { opacity: .65; cursor: wait; }
+.contact-fallback { margin-top: 1.35rem; }
 .form-status { font-size: 1rem; line-height: 1.5; }
 .form-status:empty { margin-top: -1.15rem; }
 .form-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
